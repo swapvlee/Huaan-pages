@@ -1,0 +1,1 @@
+import{a as e}from"./rolldown-runtime-B0Z9INg1.js";import{i as t,r as n}from"./vendor-react-xSxboM_v.js";var r=e(t(),1),i=e(n(),1);function a({children:e}){let[t,n]=(0,r.useState)(null);return(0,r.useEffect)(()=>{n(document.body)},[]),t?(0,i.createPortal)(e,t):null}export{a as t};

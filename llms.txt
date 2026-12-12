@@ -9,15 +9,19 @@
 ## 网站结构
 
 - [首页](https://lihuaan.cn/) — 服务展示、核心团队、客户案例、联系方式
-- [服务项目](https://lihuaan.cn/services) — 四大业务线详细介绍与价格
+- [服务项目](https://lihuaan.cn/#services) — 四大业务线介绍、细化项与参考价
+- [电脑办公](https://lihuaan.cn/services/computer-office) — 设备销售、维修与耗材
+- [弱电工程](https://lihuaan.cn/services/weak-current) — 综合布线、监控、智能楼宇
+- [软件网站](https://lihuaan.cn/services/software) — 网站、小程序与业务系统开发
+- [运维服务](https://lihuaan.cn/services/it-operations) — 驻场运维、远程支持与安全防护
 - [客户案例](https://lihuaan.cn/cases) — 弱电工程、软件开发、运维项目案例
 - [关于我们](https://lihuaan.cn/about) — 公司介绍、发展历程、团队文化
 - [最新动态](https://lihuaan.cn/events) — 公司新闻、行业资讯、活动公告
+- [产品展示](https://lihuaan.cn/Products) — 办公设备与IT产品推荐
 - [资源下载](https://lihuaan.cn/resources/downloads) — 驱动程序、工具软件、技术文档
 - [常见问题](https://lihuaan.cn/resources/faq) — IT运维、弱电工程、软件开发FAQ
-- [联系我们](https://lihuaan.cn/contact) — 在线咨询、电话、邮箱、办公地址
-- [产品展示](https://lihuaan.cn/products) — 办公设备与IT产品推荐
-- [法律声明](https://lihuaan.cn/legal) — 隐私政策、服务条款、免责声明
+- [联系我们](https://lihuaan.cn/#contact) — 在线咨询、电话、邮箱、办公地址
+- [隐私政策](https://lihuaan.cn/privacy) — 隐私政策、服务条款、免责声明
 
 ## 联系方式
 
