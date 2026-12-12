@@ -2,6 +2,39 @@
 <html lang="zh-CN">
   <head>
     <meta charset="UTF-8" />
+    <!--
+      内容安全策略（CSP）：把站点实际会加载的来源写进允许清单，
+      避免浏览器把字体、图片、接口、内嵌地图当成「未授权来源」拦掉。
+
+      这份策略由后台「网站基本设置 → 域名白名单」动态维护：
+      · 后台保存时会把生成的策略串写入本地缓存 csp_policy，本页优先读取它；
+      · 没有缓存（或缓存损坏）时退回下面这段默认策略，保证站点可用；
+      · 需要让所有访客同步时，把后台预览出的策略串粘贴到托管平台的响应头配置中。
+    -->
+    <script>
+      (function () {
+        var DEFAULT_POLICY =
+          "default-src 'self'; base-uri 'self'; object-src 'none'; script-src 'self' 'unsafe-inline' https://readdy.ai https://static.readdy.ai; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' data: https://fonts.gstatic.com; img-src 'self' data: blob: https:; media-src 'self' data: blob: https:; connect-src 'self' https://readdy.ai https://static.readdy.ai https://public.readdy.ai https://api.vapi.ai wss://api.vapi.ai https://*.supabase.co wss://*.supabase.co https://ipwho.is https://ipapi.co https://ip.useragentinfo.com https://api.qrserver.com; frame-src 'self' blob: https://www.bing.com https://readdy.ai; form-action 'self' https://readdy.ai; worker-src 'self' blob:;";
+        var policy = DEFAULT_POLICY;
+        try {
+          var cached = window.localStorage.getItem("csp_policy");
+          // 只认结构正确、且包含平台必要来源的策略，避免脏数据把站点锁死
+          if (
+            cached &&
+            cached.indexOf("default-src") === 0 &&
+            cached.indexOf("static.readdy.ai") !== -1
+          ) {
+            policy = cached;
+          }
+        } catch (e) {
+          policy = DEFAULT_POLICY;
+        }
+        var meta = document.createElement("meta");
+        meta.setAttribute("http-equiv", "Content-Security-Policy");
+        meta.setAttribute("content", policy);
+        document.head.appendChild(meta);
+      })();
+    </script>
     <!-- 现代浏览器优先SVG矢量图标 -->
     <link rel="icon" type="image/svg+xml" href="https://lihuaan.cn/LHA32.svg" />
     <!-- 回退：png图标，根路径，所有路由都不会404 -->
@@ -19,33 +52,37 @@
     <meta name="author" content="华安网" />
     <meta name="robots" content="index, follow" />
 
-    <!-- All fonts and icons are self-hosted — zero third-party CDN dependencies -->
-    <script type="module" crossorigin src="/assets/index-C7YWvwiv.js"></script>
+    <!-- 字体：Google Fonts（Manrope / IBM Plex Mono / Noto Sans SC / Fraunces / Noto Serif SC），已在上方 CSP 中放行 -->
+    <script type="module" crossorigin src="/assets/index-CZ0z0mCI.js"></script>
     <link rel="modulepreload" crossorigin href="/assets/rolldown-runtime-B0Z9INg1.js">
     <link rel="modulepreload" crossorigin href="/assets/vendor-react-xSxboM_v.js">
     <link rel="modulepreload" crossorigin href="/assets/vendor-i18n-8tyZUftv.js">
     <link rel="modulepreload" crossorigin href="/assets/vendor-supabase-Dt5qDWLI.js">
     <link rel="modulepreload" crossorigin href="/assets/vendor-charts-GjnqBx4o.js">
     <link rel="modulepreload" crossorigin href="/assets/vendor-UgT7KQpl.js">
-    <link rel="modulepreload" crossorigin href="/assets/supabase-Coznjjyj.js">
+    <link rel="modulepreload" crossorigin href="/assets/supabase-JIDFWhGR.js">
     <link rel="modulepreload" crossorigin href="/assets/cache-DODeGRFP.js">
     <link rel="modulepreload" crossorigin href="/assets/image-cache-Ds7wd8i8.js">
-    <link rel="modulepreload" crossorigin href="/assets/useSiteContent-C_oKxzjY.js">
-    <link rel="modulepreload" crossorigin href="/assets/useAuth-BoatDQsU.js">
-    <link rel="modulepreload" crossorigin href="/assets/types-CryHXgxn.js">
+    <link rel="modulepreload" crossorigin href="/assets/external-links-CMwlzfg6.js">
+    <link rel="modulepreload" crossorigin href="/assets/site-data-2nILml92.js">
+    <link rel="modulepreload" crossorigin href="/assets/useSiteData-eTscaTZj.js">
+    <link rel="modulepreload" crossorigin href="/assets/useSiteContent-Dm68TH3L.js">
+    <link rel="modulepreload" crossorigin href="/assets/useAuth-ekQUrB_T.js">
+    <link rel="modulepreload" crossorigin href="/assets/ai-models-Cfc7WMiS.js">
+    <link rel="modulepreload" crossorigin href="/assets/ai-data-DZxg-sru.js">
     <link rel="modulepreload" crossorigin href="/assets/vendor-radix-xp3jqymQ.js">
     <link rel="modulepreload" crossorigin href="/assets/utils-DZq3kCli.js">
     <link rel="modulepreload" crossorigin href="/assets/Button-Bb-X-3V-.js">
     <link rel="modulepreload" crossorigin href="/assets/Input-DZ6_kq94.js">
     <link rel="modulepreload" crossorigin href="/assets/asset-mapping-CIu12jt6.js">
     <link rel="modulepreload" crossorigin href="/assets/rec-image-BWUtEeVN.js">
-    <link rel="modulepreload" crossorigin href="/assets/recommend-n5d-v3mz.js">
-    <link rel="modulepreload" crossorigin href="/assets/recommend-admin-B1W44Le8.js">
-    <link rel="modulepreload" crossorigin href="/assets/contact-info-D7LmXOx-.js">
+    <link rel="modulepreload" crossorigin href="/assets/recommend-PgZb6E5p.js">
+    <link rel="modulepreload" crossorigin href="/assets/recommend-admin-DGoF2SRX.js">
+    <link rel="modulepreload" crossorigin href="/assets/contact-info-DuiRKDTT.js">
     <link rel="modulepreload" crossorigin href="/assets/clipboard-NxU_ckd7.js">
-    <link rel="modulepreload" crossorigin href="/assets/business-card-DayXpqQu.js">
+    <link rel="modulepreload" crossorigin href="/assets/business-card-CTSDbUXw.js">
     <link rel="stylesheet" crossorigin href="/assets/vendor-DwQ1D7WW.css">
-    <link rel="stylesheet" crossorigin href="/assets/index-BbuxrdCd.css">
+    <link rel="stylesheet" crossorigin href="/assets/index-DPjlehaK.css">
   </head>
   <body>
     <div id="root"></div>

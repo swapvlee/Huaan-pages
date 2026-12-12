@@ -1,0 +1,1 @@
+import{t as e}from"./useSiteData-eTscaTZj.js";import{o as t}from"./site-data-2nILml92.js";function n(t,n){let{data:r,loading:i,error:a,refetch:o}=e(t,n);return{data:r,loading:i,error:a,refetch:o}}function r(e){t(e)}export{n,r as t};
