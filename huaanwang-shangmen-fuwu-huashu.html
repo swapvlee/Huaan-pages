@@ -1,0 +1,330 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="华安网上门营销方案与话术本：岳阳电脑办公、弱电工程、软件网站开发、IT运维服务的客户分层、拜访话术、异议应答与跟进流程。">
+  <meta name="theme-color" content="#f5f7fb">
+  <title>华安网上门营销方案与话术本｜岳阳 IT 服务</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #172238; --muted: #64748b; --line: #e4e9f1; --paper: #fff;
+      --wash: #f5f7fb; --blue: #2457d6; --blue-dark: #193ea6;
+      --teal: #0c8b79; --amber: #a45d08; --shadow: 0 16px 48px rgba(27,45,80,.08);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 24px; }
+    body { margin: 0; background: var(--wash); color: var(--ink); font: 16px/1.75 "Microsoft YaHei","PingFang SC",system-ui,sans-serif; }
+    a { color: var(--blue); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    button { font: inherit; }
+    .topbar { position: sticky; top: 0; z-index: 5; display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 12px max(22px,calc((100vw - 1200px)/2)); border-bottom: 1px solid rgba(228,233,241,.9); background: rgba(255,255,255,.92); backdrop-filter: blur(12px); }
+    .brand { color: var(--ink); font-size: 14px; font-weight: 800; letter-spacing: .04em; }
+    .tools { display: flex; gap: 8px; }
+    .tool-btn { border: 1px solid var(--line); border-radius: 9px; background: white; color: var(--ink); padding: 7px 12px; cursor: pointer; font-size: 13px; }
+    .tool-btn:hover { border-color: var(--blue); color: var(--blue); }
+    .layout { width: min(1200px,calc(100% - 40px)); margin: 30px auto 72px; display: grid; grid-template-columns: 220px minmax(0,1fr); gap: 26px; align-items: start; }
+    .toc { position: sticky; top: 74px; padding: 18px 14px; border: 1px solid var(--line); border-radius: 16px; background: var(--paper); box-shadow: 0 8px 26px rgba(27,45,80,.04); }
+    .toc-title { margin: 0 8px 10px; color: var(--muted); font-size: 11px; font-weight: 800; letter-spacing: .12em; }
+    .toc a { display: block; padding: 6px 9px; border-radius: 8px; color: #43516a; font-size: 13px; }
+    .toc a:hover { background: #edf3ff; color: var(--blue); text-decoration: none; }
+    main { min-width: 0; }
+    .hero { position: relative; overflow: hidden; padding: clamp(26px,5vw,52px); border-radius: 22px; color: white; background: linear-gradient(130deg,#163d9b 0%,#2457d6 52%,#138e91 100%); box-shadow: var(--shadow); }
+    .hero:after { content: ""; position: absolute; width: 300px; height: 300px; right: -100px; top: -130px; border: 1px solid rgba(255,255,255,.2); border-radius: 50%; box-shadow: 0 0 0 35px rgba(255,255,255,.05),0 0 0 75px rgba(255,255,255,.04); }
+    .eyebrow { margin: 0 0 10px; color: #d3e2ff; font-size: 12px; font-weight: 800; letter-spacing: .14em; }
+    h1 { max-width: 760px; margin: 0; font-size: clamp(31px,5vw,52px); line-height: 1.18; letter-spacing: -.04em; }
+    .hero p { max-width: 720px; margin: 18px 0 0; color: #e5eeff; font-size: 16px; }
+    .hero-links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 24px; }
+    .hero-link { display: inline-flex; align-items: center; padding: 9px 14px; border-radius: 9px; background: white; color: var(--blue-dark); font-size: 13px; font-weight: 800; }
+    .hero-link.secondary { border: 1px solid rgba(255,255,255,.4); background: transparent; color: white; }
+    .hero-link:hover { text-decoration: none; transform: translateY(-1px); }
+    .disclaimer { margin-top: 22px !important; color: #d6e5ff !important; font-size: 12px !important; }
+    .section { margin-top: 20px; padding: clamp(22px,3.5vw,34px); border: 1px solid var(--line); border-radius: 18px; background: var(--paper); box-shadow: 0 8px 26px rgba(27,45,80,.035); }
+    .section h2 { margin: 0 0 16px; font-size: 24px; line-height: 1.35; letter-spacing: -.025em; }
+    .section h3 { margin: 22px 0 8px; font-size: 17px; }
+    .section p { margin: 8px 0; }
+    .lead { color: #526179; }
+    .grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 13px; }
+    .card { padding: 17px; border: 1px solid var(--line); border-radius: 13px; background: #fff; }
+    .card h3 { margin: 0 0 7px; font-size: 16px; }
+    .card p { margin: 6px 0; color: #526179; font-size: 14px; }
+    .tag { display: inline-block; margin-bottom: 9px; padding: 2px 8px; border-radius: 20px; background: #edf3ff; color: var(--blue-dark); font-size: 11px; font-weight: 800; }
+    .script { position: relative; margin: 12px 0; padding: 17px 58px 17px 18px; border-left: 3px solid var(--blue); border-radius: 0 11px 11px 0; background: #f3f6fc; color: #263650; }
+    .script p { margin: 0; }
+    .copy { position: absolute; top: 10px; right: 10px; padding: 5px 8px; border: 1px solid #dce4f1; border-radius: 7px; background: white; color: #53627a; cursor: pointer; font-size: 11px; }
+    .copy:hover { color: var(--blue); border-color: #9eb8f4; }
+    .note { margin: 14px 0; padding: 13px 15px; border: 1px solid #d6e8e4; border-radius: 10px; background: #f0faf7; color: #285d52; font-size: 14px; }
+    .warning { border-color: #f1dfbf; background: #fff9ee; color: #79500e; }
+    .steps { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 10px; margin: 14px 0; }
+    .step { padding: 14px; border-radius: 12px; background: #f4f7fc; }
+    .step b { display: block; color: var(--blue); font-size: 13px; }
+    .step span { color: #526179; font-size: 13px; }
+    .qa { padding: 15px 0; border-top: 1px solid var(--line); }
+    .qa:first-of-type { border-top: 0; }
+    .question { margin: 0 0 5px; font-weight: 800; }
+    .answer { margin: 0; color: #526179; }
+    .checklist { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 8px 20px; padding: 0; list-style: none; }
+    .checklist li { position: relative; padding-left: 24px; color: #43516a; }
+    .checklist li:before { content: "✓"; position: absolute; left: 0; color: var(--teal); font-weight: 900; }
+    .table-wrap { overflow-x: auto; }
+    table { width: 100%; border-collapse: collapse; font-size: 14px; }
+    th,td { padding: 11px 10px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+    th { color: #46556e; background: #f7f9fc; font-size: 12px; }
+    .footer { margin: 20px 0 0; padding: 18px 8px; color: var(--muted); text-align: center; font-size: 12px; }
+    .mobile-toc { display: none; }
+    @media (max-width: 820px) {
+      .layout { grid-template-columns: 1fr; width: min(100% - 24px,760px); margin-top: 14px; }
+      .toc { display: none; }
+      .mobile-toc { display: block; margin-top: 14px; padding: 14px; border: 1px solid var(--line); border-radius: 13px; background: white; }
+      .mobile-toc summary { cursor: pointer; color: var(--blue-dark); font-weight: 800; }
+      .mobile-toc nav { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 4px 10px; margin-top: 8px; }
+      .mobile-toc a { padding: 4px 0; font-size: 13px; }
+      .topbar { padding: 10px 14px; }
+      .steps { grid-template-columns: repeat(2,minmax(0,1fr)); }
+    }
+    @media (max-width: 520px) {
+      body { font-size: 15px; }
+      .layout { width: calc(100% - 18px); }
+      .grid,.checklist { grid-template-columns: 1fr; }
+      .section { padding: 20px 16px; }
+      .section h2 { font-size: 21px; }
+      .tools .tool-btn { padding: 6px 9px; font-size: 12px; }
+      .brand { font-size: 12px; }
+    }
+    @media print {
+      @page { margin: 15mm; }
+      body { background: white; font-size: 11pt; }
+      .topbar,.toc,.mobile-toc,.copy,.hero-links { display: none !important; }
+      .layout { display: block; width: 100%; margin: 0; }
+      .hero,.section { box-shadow: none; break-inside: avoid; }
+      .hero { padding: 25px; print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+      .section { margin-top: 12px; padding: 18px; }
+      a { color: inherit; }
+      .script,.note,.step,th { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">华安网 · 本地 IT 服务上门营销手册</div>
+    <div class="tools">
+      <button class="tool-btn" type="button" onclick="window.print()">打印 / 另存 PDF</button>
+      <button class="tool-btn" type="button" onclick="window.scrollTo({top:0,behavior:'smooth'})">回到顶部 ↑</button>
+    </div>
+  </header>
+  <div class="layout">
+    <aside class="toc" aria-label="目录">
+      <p class="toc-title">快速导航</p>
+      <a href="#position">华安网怎么介绍</a>
+      <a href="#plan">上门路线</a>
+      <a href="#audience">客户分层</a>
+      <a href="#services">四类服务话术</a>
+      <a href="#questions">需求提问</a>
+      <a href="#objections">异议应答</a>
+      <a href="#close">报价与跟进</a>
+      <a href="#checklist">拜访清单</a>
+    </aside>
+    <main>
+      <section class="hero">
+        <p class="eyebrow">FIELD SALES PLAYBOOK · YUEYANG IT SERVICES</p>
+        <h1>华安网上门营销<br>方案与话术本</h1>
+        <p>面向岳阳及周边企业、商户和个人客户，推广华安网的电脑办公、弱电工程、软件网站和 IT 运维服务。先识别问题，再匹配服务；不靠夸大承诺，靠清楚的评估、方案和交付建立信任。</p>
+        <div class="hero-links">
+          <a class="hero-link" href="https://lihuaan.cn" target="_blank" rel="noopener noreferrer">访问华安网官网 ↗</a>
+          <a class="hero-link secondary" href="https://lihuaan.cn/services/computer-office" target="_blank" rel="noopener noreferrer">电脑办公服务 ↗</a>
+          <a class="hero-link secondary" href="https://lihuaan.cn/services/weak-current" target="_blank" rel="noopener noreferrer">弱电工程服务 ↗</a>
+        </div>
+        <p class="disclaimer">本手册依据华安网网站服务介绍整理。价格、服务区域、响应时间、质保和项目范围可能因现场情况与合同约定不同，正式沟通时以当前服务页面、书面报价和合同为准。</p>
+      </section>
+      <details class="mobile-toc">
+        <summary>展开目录</summary>
+        <nav>
+          <a href="#position">华安网介绍</a><a href="#plan">上门路线</a>
+          <a href="#audience">客户分层</a><a href="#services">四类服务</a>
+          <a href="#questions">需求提问</a><a href="#objections">异议应答</a>
+          <a href="#close">报价跟进</a><a href="#checklist">拜访清单</a>
+        </nav>
+      </details>
+
+      <section class="section" id="position">
+        <h2>01 · 华安网怎么介绍</h2>
+        <p class="lead">华安网是立足岳阳的 IT 综合服务商，服务覆盖电脑办公、弱电工程、软件网站和运维服务，从单台设备支持到企业 IT 项目都可以先沟通需求、评估适配范围。</p>
+        <div class="script">
+          <button class="copy" type="button" onclick="copyText(this)">复制</button>
+          <p>“您好，我是华安网的【姓名】。我们在岳阳做 IT 技术服务，主要有电脑办公、网络和监控等弱电工程、软件网站开发，以及企业 IT 运维。今天来是想了解一下您这边最近有没有相关需求；如果现在不方便，我可以改天再联系。”</p>
+        </div>
+        <div class="grid">
+          <article class="card"><span class="tag">个人 / 家庭</span><h3>电脑、网络、数据问题</h3><p>电脑故障、系统维护、办公软件、数据备份恢复、设备选购等，先判断故障和需求，再说明费用与处理方式。</p></article>
+          <article class="card"><span class="tag">商户 / 小微企业</span><h3>稳定营业与办公</h3><p>电脑、打印设备、网络、监控和日常维护，关注故障影响、设备数量、上门范围和响应安排。</p></article>
+          <article class="card"><span class="tag">企业 / 机构负责人</span><h3>项目规划与持续保障</h3><p>综合布线、机房、安防、会议室、系统开发、服务器与数据备份，重视需求范围、工期、验收和售后条款。</p></article>
+          <article class="card"><span class="tag">行政 / IT / 项目负责人</span><h3>可执行、可交接的方案</h3><p>先梳理现状、接口人和技术限制，再提供清晰的工作范围、报价、实施计划和服务边界。</p></article>
+        </div>
+      </section>
+
+      <section class="section" id="plan">
+        <h2>02 · 上门拜访路线：从打招呼到约定下一步</h2>
+        <div class="steps">
+          <div class="step"><b>① 获得许可</b><span>自报姓名和公司，询问是否方便</span></div>
+          <div class="step"><b>② 判断需求</b><span>了解现状、故障或项目计划</span></div>
+          <div class="step"><b>③ 匹配服务</b><span>只介绍与对方情况相关的部分</span></div>
+          <div class="step"><b>④ 约定行动</b><span>勘查、检测、需求会或回访</span></div>
+        </div>
+        <h3>拜访前准备</h3>
+        <ul>
+          <li>根据客户类型带对应案例、服务页或项目资料，不要一次塞一堆材料。</li>
+          <li>工程类客户准备现场勘查问题清单；软件类准备需求访谈提纲；维修类先准备故障记录方式。</li>
+          <li>确认当前服务价格、上门范围、预约时间、服务人员安排和可承诺的响应政策。</li>
+          <li>准备官网链接、电话和二维码；不在公共设备或客户系统上保存敏感信息。</li>
+        </ul>
+        <h3>通用开场与时间许可</h3>
+        <div class="script">
+          <button class="copy" type="button" onclick="copyText(this)">复制</button>
+          <p>“老板/您好，打扰一下。我是华安网的【姓名】，我们在岳阳做电脑办公、弱电工程、软件网站和 IT 运维。想简单了解下您目前【门店/办公室/项目】有没有 IT 方面需要处理的事。您现在方便聊一分钟吗？如果正在忙，我就不耽误您。”</p>
+        </div>
+        <div class="note">别从“我们什么都能做”开始。先问客户正在处理什么，再选择一个相关服务切入；对方明确不需要或不方便时，礼貌结束。</div>
+      </section>
+
+      <section class="section" id="audience">
+        <h2>03 · 按客户对象调整沟通重点</h2>
+        <div class="grid">
+          <article class="card"><span class="tag">个人用户 / 家庭</span><h3>从具体故障和使用场景切入</h3><p><strong>开场：</strong>“您这边是电脑、网络还是数据方面遇到问题？我先听一下现象，判断是远程能处理还是需要上门检测。”</p><p><strong>重点：</strong>把检测、维修、配件、数据风险和费用确认流程说清楚。</p></article>
+          <article class="card"><span class="tag">零售店 / 餐饮店 / 工作室</span><h3>从营业中断和设备协同切入</h3><p><strong>开场：</strong>“店里收银电脑、打印设备、网络和监控平时谁负责维护？出问题时一般多久能恢复？”</p><p><strong>重点：</strong>设备清单、营业时间、故障影响、是否需要定期维护。</p></article>
+          <article class="card"><span class="tag">中小企业 / 办公室</span><h3>从办公效率与运维责任切入</h3><p><strong>开场：</strong>“贵司现在电脑、打印、网络和服务器是内部同事维护，还是有外部服务商？近期有没有反复出现的问题？”</p><p><strong>重点：</strong>设备数量、地点、服务频率、联系人、预算周期和服务等级。</p></article>
+          <article class="card"><span class="tag">学校 / 物业 / 园区 / 工厂</span><h3>从项目现场和建设计划切入</h3><p><strong>开场：</strong>“您好，我们做网络综合布线、机房、监控和会议系统。想了解一下贵单位近期有没有新建、改造或维保计划，应该联系哪位项目负责人？”</p><p><strong>重点：</strong>现场条件、招采流程、施工窗口、规范要求和验收标准。</p></article>
+          <article class="card"><span class="tag">创业团队 / 品牌企业</span><h3>从业务流程和数字化需求切入</h3><p><strong>开场：</strong>“您现在是准备做官网/小程序，还是有内部流程需要系统化？我可以先帮您把需求拆成页面、功能和数据对接几部分。”</p><p><strong>重点：</strong>目标用户、核心流程、功能优先级、预算区间、上线时间和维护责任。</p></article>
+          <article class="card"><span class="tag">已有供应商的客户</span><h3>争取补位，而不是贬低对方</h3><p><strong>开场：</strong>“有固定合作伙伴挺好的。我不建议为了换而换。如果您愿意，我们可以作为备用技术支持，或只针对【一个明确问题】做评估。”</p><p><strong>重点：</strong>不攻击现有供应商；厘清是否有未覆盖的服务缺口。</p></article>
+        </div>
+      </section>
+
+      <section class="section" id="services">
+        <h2>04 · 四大服务板块：问题、话术与下一步</h2>
+        <h3>电脑办公：维修、软件、数据、设备</h3>
+        <div class="script">
+          <button class="copy" type="button" onclick="copyText(this)">复制</button>
+          <p>“我们提供电脑故障检测与维修、系统和办公软件维护、数据备份与恢复，以及办公设备采购和部署。您这边是单台电脑的问题，还是多台设备需要统一处理？我先记录型号和故障现象，再说明检测方式和报价。”</p>
+        </div>
+        <p><strong>探需：</strong>故障从什么时候开始？有没有报错或异常声音？设备型号、数量和使用地点？数据是否有备份？是否影响营业或办公？</p>
+        <div class="note warning"><strong>数据恢复特别说明：</strong>不要承诺一定恢复或随口报成功率。提醒客户避免继续写入数据，先做检测评估；未获许可不要打开或复制个人文件。</div>
+
+        <h3>弱电工程：布线、机房、监控、会议系统</h3>
+        <div class="script">
+          <button class="copy" type="button" onclick="copyText(this)">复制</button>
+          <p>“这类项目最好先看现场和图纸。我们可以先了解面积、点位、现有设备和计划工期，再安排合适的技术人员评估，整理施工范围、设备清单、报价和交付计划。您目前是新建、扩容，还是原系统改造？”</p>
+        </div>
+        <p><strong>探需：</strong>项目地址和施工窗口？网络点位/摄像头/会议室数量？是否有图纸、现有设备和网络？谁负责审批与验收？现场勘查需不需要预约或办理进场手续？</p>
+
+        <h3>软件网站：小程序、网站、数据看板、定制系统</h3>
+        <div class="script">
+          <button class="copy" type="button" onclick="copyText(this)">复制</button>
+          <p>“我们做小程序、企业网站、管理系统和数据看板。为了避免先报一个不准确的价格，我想先了解谁会使用、最重要的业务流程、必须具备的功能，以及要不要连接现有系统。梳理后再给您分阶段方案和明细报价。”</p>
+        </div>
+        <p><strong>探需：</strong>项目要解决什么业务问题？目标用户是谁？核心功能有哪些？是否需要支付、会员、地图或第三方系统对接？内容谁维护？计划上线时间？</p>
+
+        <h3>IT 运维：巡检、监控、备份、响应</h3>
+        <div class="script">
+          <button class="copy" type="button" onclick="copyText(this)">复制</button>
+          <p>“如果贵司服务器、网络和数据备份需要长期有人负责，我们可以先盘点设备、系统和现有风险，再按日常巡检、故障响应、备份和监控范围设计服务级别。您目前最担心的是故障停机、数据丢失，还是缺少固定维护人员？”</p>
+        </div>
+        <p><strong>探需：</strong>服务器/网络设备和云资源有哪些？有没有定期备份、恢复演练和告警？当前故障由谁处理？希望覆盖的时间段和响应等级是什么？</p>
+        <div class="note">官网运维页展示了 7×24 响应、30 分钟远程响应、2 小时现场到场等服务口径。具体适用区域、服务等级、可用性指标和赔付/例外条件，必须以当前 SLA 与签约内容为准，不能把宣传口径扩大成无条件保证。</div>
+      </section>
+
+      <section class="section" id="questions">
+        <h2>05 · 需求提问：先收集信息，不急着报价</h2>
+        <div class="grid">
+          <article class="card"><h3>维修 / 设备支持</h3><p>设备型号和数量？故障现象？是否影响工作？有无备份？期望上门时间和地址？</p></article>
+          <article class="card"><h3>工程 / 弱电项目</h3><p>项目阶段和地点？现场面积、点位和现有图纸？施工时间窗口？预算和验收要求？</p></article>
+          <article class="card"><h3>软件 / 网站开发</h3><p>要解决的业务问题？用户和流程？必需功能？对接系统？预算范围和目标上线日期？</p></article>
+          <article class="card"><h3>运维 / 长期服务</h3><p>设备与系统清单？当前维护方式？备份和监控现状？希望的服务时段、响应等级和汇报方式？</p></article>
+        </div>
+        <h3>复述需求，确认理解一致</h3>
+        <div class="script">
+          <button class="copy" type="button" onclick="copyText(this)">复制</button>
+          <p>“我确认一下：您现在主要需要【需求】，涉及【设备/系统/范围】，希望在【时间】前完成；您最关心的是【重点】。我先按这个范围核实方案和费用，有遗漏您随时补充。”</p>
+        </div>
+      </section>
+
+      <section class="section" id="objections">
+        <h2>06 · 常见异议与回答</h2>
+        <div class="qa"><p class="question">“你们具体能做什么？”</p><p class="answer">“华安网主要有四类服务：电脑办公、弱电工程、软件网站和 IT 运维。您告诉我现在遇到的具体问题，我帮您判断对应板块和下一步，不相关的服务不展开推。”</p></div>
+        <div class="qa"><p class="question">“先报个价，我再考虑。”</p><p class="answer">“可以先给您报价方向，不过准确费用要看故障、设备、点位或功能范围。我先确认几个关键信息，避免报低了后面加项，或报高了不适合；正式费用会写清包含和不包含的内容。”</p></div>
+        <div class="qa"><p class="question">“别家更便宜。”</p><p class="answer">“价格确实要比较。建议把服务范围、材料/设备型号、工期、质保和售后响应放在一起看。我可以按同一范围列明细，您再判断是否合适。”</p></div>
+        <div class="qa"><p class="question">“能不能今天就来 / 马上修好？”</p><p class="answer">“我先确认地址、故障情况和当前排班，再告诉您可到达的时间。到场时间和修复时间不是一回事；如果需要配件或进一步检测，我会先告知再处理。”</p></div>
+        <div class="qa"><p class="question">“你们做过类似项目吗？有案例吗？”</p><p class="answer">“可以给您看官网公开的相关案例，说明项目类型和处理范围。如果项目涉及客户隐私，我不会未经允许透露客户名称或数据；也可以先交流您的现场情况，再判断经验是否匹配。”</p></div>
+        <div class="qa"><p class="question">“你们能保证不出问题吗？”</p><p class="answer">“任何系统和工程都不能承诺绝对零故障。我们可以把检查、验收、保修、维护和响应方式写清楚，让责任范围可核对。具体承诺以项目方案和合同为准。”</p></div>
+        <div class="qa"><p class="question">“软件项目多久能交付？”</p><p class="answer">“要看功能范围、资料准备、第三方接口和确认速度。需求梳理后我们会给阶段计划和验收节点；范围变化时同步评估工期与费用。”</p></div>
+        <div class="qa"><p class="question">“数据和账号怎么保障？”</p><p class="answer">“我们会先确认数据类型、访问权限、备份和交接要求，按项目需要约定保密与权限管理方式。请不要在初次沟通时发送密码、验证码或完整客户数据。”</p></div>
+        <div class="qa"><p class="question">“你们服务到我这个地方吗？”</p><p class="answer">“华安网立足岳阳，网站列有岳阳及周边县市区服务范围，也提供远程支持。您把具体地址和需求告诉我，我先确认人员安排、到场时间以及是否涉及额外交通费用。”</p></div>
+        <div class="qa"><p class="question">“我已经有供应商了，不考虑。”</p><p class="answer">“理解，已有合作就先保持稳定。我可以留下官网和联系方式，之后如果有专项项目、临时增援或第二意见，再按您的需要联系。”</p></div>
+      </section>
+
+      <section class="section" id="close">
+        <h2>07 · 报价、预约和跟进话术</h2>
+        <h3>工程类：预约现场勘查</h3>
+        <div class="script"><button class="copy" type="button" onclick="copyText(this)">复制</button><p>“为了把点位、材料和施工条件看准确，我建议约一次现场勘查。您看【日期/时段】是否方便？我先确认参与人员和需要准备的图纸，勘查后再按确认范围出方案和报价。”</p></div>
+        <h3>维修类：先检测，再确认维修</h3>
+        <div class="script"><button class="copy" type="button" onclick="copyText(this)">复制</button><p>“下一步先做【远程初步判断/现场检测】，检测费用和后续维修费用我会分开说明。确认故障、配件和费用后再开始维修，未经您同意不会擅自更换部件或处理数据。”</p></div>
+        <h3>软件类：约需求沟通</h3>
+        <div class="script"><button class="copy" type="button" onclick="copyText(this)">复制</button><p>“我们可以约【30/60】分钟，把用户、流程、必须功能和上线时间先梳理一遍。会后我整理需求清单和待确认项，再给您方案、阶段安排和报价。”</p></div>
+        <h3>运维类：约设备盘点</h3>
+        <div class="script"><button class="copy" type="button" onclick="copyText(this)">复制</button><p>“我们先盘点服务器、网络、备份和现有维护方式，了解希望覆盖的服务时段。之后按基础维保和所需 SLA 列出服务范围，您比较后再决定是否合作。”</p></div>
+        <h3>对方允许跟进后的消息</h3>
+        <div class="script"><button class="copy" type="button" onclick="copyText(this)">复制</button><p>“您好，我是华安网的【姓名】，今天到访沟通了【需求】。我按约定把【服务资料/案例/待确认事项】发给您。关于【事项】我核实后于【时间】前回复；如果安排有变化，您告诉我即可。”</p></div>
+        <div class="note warning"><strong>价格与签约：</strong>不口头承诺未核实的固定价格、免费勘查、到场时效或质保范围。书面报价注明服务边界、材料/设备、付款节点、工期、验收、售后与可能的额外费用。</div>
+      </section>
+
+      <section class="section" id="checklist">
+        <h2>08 · 拜访检查清单与联系方式</h2>
+        <h3>出发前</h3>
+        <ul class="checklist">
+          <li>确认客户类型、可能需求和负责联系人</li>
+          <li>手机可访问官网和相关服务页面</li>
+          <li>带好名片、记录表和相关案例资料</li>
+          <li>核对当前价格、区域、排班和服务政策</li>
+          <li>维修不索要密码；项目不携带其他客户资料</li>
+          <li>预约勘查时确认地址、进场要求和联系人</li>
+        </ul>
+        <h3>每次拜访后</h3>
+        <div class="table-wrap">
+          <table><tbody>
+            <tr><th>客户 / 联系人</th><td>____________________________________________</td></tr>
+            <tr><th>客户类型 / 所在地区</th><td>____________________________________________</td></tr>
+            <tr><th>对应服务板块</th><td>□ 电脑办公　□ 弱电工程　□ 软件网站　□ IT 运维</td></tr>
+            <tr><th>客户现状与核心需求</th><td>____________________________________________</td></tr>
+            <tr><th>待核实信息</th><td>____________________________________________</td></tr>
+            <tr><th>下一步 / 约定时间</th><td>____________________________________________</td></tr>
+            <tr><th>是否同意跟进</th><td>□ 同意按约定方式联系　□ 暂不跟进</td></tr>
+          </tbody></table>
+        </div>
+        <h3>华安网联系方式</h3>
+        <p>官网：<a href="https://lihuaan.cn" target="_blank" rel="noopener noreferrer">https://lihuaan.cn</a></p>
+        <p>电话：<a href="tel:+8618821882107">188-2188-2107</a>　邮箱：<a href="mailto:swapv@qq.com">swapv@qq.com</a></p>
+        <p>服务项目：<a href="https://lihuaan.cn/services/computer-office" target="_blank" rel="noopener noreferrer">电脑办公</a> · <a href="https://lihuaan.cn/services/weak-current" target="_blank" rel="noopener noreferrer">弱电工程</a> · <a href="https://lihuaan.cn/services/software" target="_blank" rel="noopener noreferrer">软件网站</a> · <a href="https://lihuaan.cn/services/it-operations" target="_blank" rel="noopener noreferrer">IT 运维</a></p>
+        <div class="note warning"><strong>拜访底线：</strong>不冒充平台或政府人员，不夸大资质、案例或服务能力；不未经同意拍摄现场、复制数据或添加私人联系方式；客户拒绝后停止推销。</div>
+      </section>
+      <footer class="footer">华安网 · 本地 IT 服务上门营销方案与话术本<br>服务承诺请以最新官网信息、正式报价及双方签订的合同为准。</footer>
+    </main>
+  </div>
+  <script>
+    function copyText(button) {
+      var text = button.parentElement.querySelector("p").innerText;
+      if (!navigator.clipboard) {
+        var field = document.createElement("textarea");
+        field.value = text;
+        field.style.position = "fixed";
+        field.style.opacity = "0";
+        document.body.appendChild(field);
+        field.select();
+        document.execCommand("copy");
+        field.remove();
+      } else {
+        navigator.clipboard.writeText(text).catch(function () { window.prompt("复制以下话术：", text); });
+      }
+      var original = button.innerText;
+      button.innerText = "已复制";
+      window.setTimeout(function () { button.innerText = original; }, 1400);
+    }
+  </script>
+</body>
+</html>

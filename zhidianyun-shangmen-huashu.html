@@ -1,0 +1,422 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="华安网智店云（智慧门店）上门营销方案与话术本：客户分层、开场、需求提问、产品演示、异议应答与跟进。">
+  <meta name="theme-color" content="#f5f7fb">
+  <title>智店云上门营销方案与话术本｜华安网</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #172238;
+      --muted: #64748b;
+      --line: #e4e9f1;
+      --paper: #fff;
+      --wash: #f5f7fb;
+      --blue: #2457d6;
+      --blue-dark: #193ea6;
+      --teal: #0c8b79;
+      --amber: #a45d08;
+      --shadow: 0 16px 48px rgba(27, 45, 80, .08);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 24px; }
+    body {
+      margin: 0;
+      background: var(--wash);
+      color: var(--ink);
+      font: 16px/1.75 "Microsoft YaHei", "PingFang SC", system-ui, sans-serif;
+    }
+    a { color: var(--blue); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    button { font: inherit; }
+    .topbar {
+      position: sticky; top: 0; z-index: 5;
+      display: flex; justify-content: space-between; align-items: center; gap: 16px;
+      padding: 12px max(22px, calc((100vw - 1200px) / 2));
+      border-bottom: 1px solid rgba(228, 233, 241, .9);
+      background: rgba(255,255,255,.92); backdrop-filter: blur(12px);
+    }
+    .brand { color: var(--ink); font-size: 14px; font-weight: 800; letter-spacing: .04em; }
+    .tools { display: flex; gap: 8px; }
+    .tool-btn {
+      border: 1px solid var(--line); border-radius: 9px; background: white;
+      color: var(--ink); padding: 7px 12px; cursor: pointer; font-size: 13px;
+    }
+    .tool-btn:hover { border-color: var(--blue); color: var(--blue); }
+    .layout {
+      width: min(1200px, calc(100% - 40px)); margin: 30px auto 72px;
+      display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: 26px; align-items: start;
+    }
+    .toc {
+      position: sticky; top: 74px; padding: 18px 14px;
+      border: 1px solid var(--line); border-radius: 16px; background: var(--paper);
+      box-shadow: 0 8px 26px rgba(27,45,80,.04);
+    }
+    .toc-title { margin: 0 8px 10px; color: var(--muted); font-size: 11px; font-weight: 800; letter-spacing: .12em; }
+    .toc a {
+      display: block; padding: 6px 9px; border-radius: 8px; color: #43516a; font-size: 13px;
+    }
+    .toc a:hover { background: #edf3ff; color: var(--blue); text-decoration: none; }
+    main { min-width: 0; }
+    .hero {
+      position: relative; overflow: hidden; padding: clamp(26px, 5vw, 52px);
+      border-radius: 22px; color: white;
+      background: linear-gradient(130deg, #163d9b 0%, #2457d6 52%, #138e91 100%);
+      box-shadow: var(--shadow);
+    }
+    .hero:after {
+      content: ""; position: absolute; width: 300px; height: 300px; right: -100px; top: -130px;
+      border: 1px solid rgba(255,255,255,.2); border-radius: 50%;
+      box-shadow: 0 0 0 35px rgba(255,255,255,.05), 0 0 0 75px rgba(255,255,255,.04);
+    }
+    .eyebrow { margin: 0 0 10px; color: #d3e2ff; font-size: 12px; font-weight: 800; letter-spacing: .14em; }
+    h1 { max-width: 720px; margin: 0; font-size: clamp(31px, 5vw, 52px); line-height: 1.18; letter-spacing: -.04em; }
+    .hero p { max-width: 700px; margin: 18px 0 0; color: #e5eeff; font-size: 16px; }
+    .hero-links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 24px; }
+    .hero-link {
+      display: inline-flex; align-items: center; padding: 9px 14px; border-radius: 9px;
+      background: white; color: var(--blue-dark); font-size: 13px; font-weight: 800;
+    }
+    .hero-link.secondary { border: 1px solid rgba(255,255,255,.4); background: transparent; color: white; }
+    .hero-link:hover { text-decoration: none; transform: translateY(-1px); }
+    .disclaimer { margin-top: 22px; color: #d6e5ff; font-size: 12px; }
+    .section {
+      margin-top: 20px; padding: clamp(22px, 3.5vw, 34px);
+      border: 1px solid var(--line); border-radius: 18px; background: var(--paper);
+      box-shadow: 0 8px 26px rgba(27,45,80,.035);
+    }
+    .section h2 { margin: 0 0 16px; font-size: 24px; line-height: 1.35; letter-spacing: -.025em; }
+    .section h3 { margin: 22px 0 8px; font-size: 17px; }
+    .section h3:first-child { margin-top: 0; }
+    .section p { margin: 8px 0; }
+    .lead { color: #526179; }
+    .grid { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 13px; }
+    .card { padding: 17px; border: 1px solid var(--line); border-radius: 13px; background: #fff; }
+    .card h3 { margin: 0 0 7px; font-size: 16px; }
+    .card p { margin: 6px 0; color: #526179; font-size: 14px; }
+    .tag {
+      display: inline-block; margin-bottom: 9px; padding: 2px 8px; border-radius: 20px;
+      background: #edf3ff; color: var(--blue-dark); font-size: 11px; font-weight: 800;
+    }
+    .script {
+      position: relative; margin: 12px 0; padding: 17px 58px 17px 18px;
+      border-left: 3px solid var(--blue); border-radius: 0 11px 11px 0;
+      background: #f3f6fc; color: #263650;
+    }
+    .script p { margin: 0; }
+    .copy {
+      position: absolute; top: 10px; right: 10px; padding: 5px 8px;
+      border: 1px solid #dce4f1; border-radius: 7px; background: white;
+      color: #53627a; cursor: pointer; font-size: 11px;
+    }
+    .copy:hover { color: var(--blue); border-color: #9eb8f4; }
+    .note {
+      margin: 14px 0; padding: 13px 15px; border: 1px solid #d6e8e4;
+      border-radius: 10px; background: #f0faf7; color: #285d52; font-size: 14px;
+    }
+    .warning { border-color: #f1dfbf; background: #fff9ee; color: #79500e; }
+    .steps { display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); gap: 10px; margin: 14px 0; }
+    .step { padding: 14px; border-radius: 12px; background: #f4f7fc; }
+    .step b { display: block; color: var(--blue); font-size: 13px; }
+    .step span { color: #526179; font-size: 13px; }
+    .qa { padding: 15px 0; border-top: 1px solid var(--line); }
+    .qa:first-of-type { border-top: 0; }
+    .question { margin: 0 0 5px; font-weight: 800; }
+    .answer { margin: 0; color: #526179; }
+    .checklist { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 8px 20px; padding: 0; list-style: none; }
+    .checklist li { position: relative; padding-left: 24px; color: #43516a; }
+    .checklist li:before { content: "✓"; position: absolute; left: 0; color: var(--teal); font-weight: 900; }
+    .table-wrap { overflow-x: auto; }
+    table { width: 100%; border-collapse: collapse; font-size: 14px; }
+    th, td { padding: 11px 10px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+    th { color: #46556e; background: #f7f9fc; font-size: 12px; }
+    .footer { margin: 20px 0 0; padding: 18px 8px; color: var(--muted); text-align: center; font-size: 12px; }
+    .mobile-toc { display: none; }
+    @media (max-width: 820px) {
+      .layout { grid-template-columns: 1fr; width: min(100% - 24px, 760px); margin-top: 14px; }
+      .toc { display: none; }
+      .mobile-toc { display: block; margin-top: 14px; padding: 14px; border: 1px solid var(--line); border-radius: 13px; background: white; }
+      .mobile-toc summary { cursor: pointer; color: var(--blue-dark); font-weight: 800; }
+      .mobile-toc nav { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 4px 10px; margin-top: 8px; }
+      .mobile-toc a { padding: 4px 0; font-size: 13px; }
+      .topbar { padding: 10px 14px; }
+      .steps { grid-template-columns: repeat(2,minmax(0,1fr)); }
+    }
+    @media (max-width: 520px) {
+      body { font-size: 15px; }
+      .layout { width: calc(100% - 18px); }
+      .grid, .checklist { grid-template-columns: 1fr; }
+      .section { padding: 20px 16px; }
+      .section h2 { font-size: 21px; }
+      .tools .tool-btn { padding: 6px 9px; font-size: 12px; }
+      .brand { font-size: 12px; }
+    }
+    @media print {
+      @page { margin: 15mm; }
+      body { background: white; font-size: 11pt; }
+      .topbar, .toc, .mobile-toc, .copy, .hero-links { display: none !important; }
+      .layout { display: block; width: 100%; margin: 0; }
+      .hero, .section { box-shadow: none; break-inside: avoid; }
+      .hero { padding: 25px; print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+      .section { margin-top: 12px; padding: 18px; }
+      a { color: inherit; }
+      .script, .note, .step, th { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">华安网 · 智店云上门营销手册</div>
+    <div class="tools">
+      <button class="tool-btn" type="button" onclick="window.print()">打印 / 另存 PDF</button>
+      <button class="tool-btn" type="button" onclick="window.scrollTo({top:0,behavior:'smooth'})">回到顶部 ↑</button>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside class="toc" aria-label="目录">
+      <p class="toc-title">快速导航</p>
+      <a href="#position">产品定位</a>
+      <a href="#plan">上门路线</a>
+      <a href="#open">开场与探需</a>
+      <a href="#audience">按客户类型沟通</a>
+      <a href="#demo">现场演示</a>
+      <a href="#objections">异议应答</a>
+      <a href="#close">促成与跟进</a>
+      <a href="#checklist">拜访清单</a>
+    </aside>
+
+    <main>
+      <section class="hero">
+        <p class="eyebrow">FIELD SALES PLAYBOOK · 岳阳本地门店拜访</p>
+        <h1>智店云上门营销<br>方案与话术本</h1>
+        <p>先了解老板怎么经营，再用一段真实演示说明智店云能帮上什么忙。目标不是“当场卖出去”，而是争取一次合适的演示、试用或需求沟通。</p>
+        <div class="hero-links">
+          <a class="hero-link" href="https://zdy.lihuaan.cn" target="_blank" rel="noopener noreferrer">打开智店云演示入口 ↗</a>
+          <a class="hero-link secondary" href="https://lihuaan.cn" target="_blank" rel="noopener noreferrer">华安网官网 ↗</a>
+        </div>
+        <p class="disclaimer">官网产品页名称为“智慧门店”；本手册中“智店云”用于便于沟通的简称。功能、试用条件与报价请以当前产品版本和实际方案为准。</p>
+      </section>
+
+      <details class="mobile-toc">
+        <summary>展开目录</summary>
+        <nav>
+          <a href="#position">产品定位</a><a href="#plan">上门路线</a>
+          <a href="#open">开场与探需</a><a href="#audience">客户类型</a>
+          <a href="#demo">现场演示</a><a href="#objections">异议应答</a>
+          <a href="#close">促成与跟进</a><a href="#checklist">拜访清单</a>
+        </nav>
+      </details>
+
+      <section class="section" id="position">
+        <h2>01 · 一句话讲清楚产品</h2>
+        <p class="lead">智店云对应华安网的智慧门店产品，面向零售、餐饮、美业、便利店等实体门店。官网介绍的能力包括收银、会员、库存、经营分析和线上商城，支持电脑、平板、手机等使用场景。</p>
+        <div class="script">
+          <button class="copy" type="button" onclick="copyText(this)">复制</button>
+          <p>“智店云是华安网做的一套门店经营管理工具，主要把收银、会员、库存和经营数据放在一起管理。具体适不适合您，我先了解一下现在的做法，再给您看对应的功能，不合适我也会直接说明。”</p>
+        </div>
+        <div class="grid">
+          <article class="card"><span class="tag">老板关心</span><h3>少重复、少手工</h3><p>从收银、库存、会员等日常环节切入，先问目前哪些工作最费时间，再展示相关流程。</p></article>
+          <article class="card"><span class="tag">店长关心</span><h3>每天经营看得清</h3><p>围绕销售记录、商品表现、库存情况等问题交流，现场展示实际报表，不承诺未经验证的收益数字。</p></article>
+          <article class="card"><span class="tag">连锁经营者关心</span><h3>多店数据更好协同</h3><p>了解门店数量、总部与分店的管理方式，再核对当前版本适用的多店能力和权限方案。</p></article>
+          <article class="card"><span class="tag">员工关心</span><h3>上手是否简单</h3><p>请对方亲手试一次常见操作，比空讲功能更容易判断是否顺手。</p></article>
+        </div>
+        <div class="note warning"><strong>承诺边界：</strong>不随口承诺“营业额一定提升”“所有设备都能接”“旧数据肯定能迁”“永久免费”。先把需求记下来，核实版本、硬件、数据迁移和费用后再答复。</div>
+      </section>
+
+      <section class="section" id="plan">
+        <h2>02 · 上门营销路线：从拜访到下一步</h2>
+        <div class="steps">
+          <div class="step"><b>① 找对人</b><span>老板、店长或实际负责收银/库存的人</span></div>
+          <div class="step"><b>② 问现状</b><span>先问流程和困扰，不急着讲产品</span></div>
+          <div class="step"><b>③ 演一件事</b><span>只演示对方最关心的一项操作</span></div>
+          <div class="step"><b>④ 约下一步</b><span>预约演示、试用沟通或回访时间</span></div>
+        </div>
+        <h3>建议拜访节奏</h3>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>阶段</th><th>建议做法</th><th>本次结果</th></tr></thead>
+            <tbody>
+              <tr><td>拜访前</td><td>按行业整理片区；避开明显忙碌时段；准备手机演示、名片/二维码和需求记录。</td><td>明确今天希望联系谁、约到什么下一步。</td></tr>
+              <tr><td>到店后</td><td>征求时间许可；观察门店类型和经营场景；先问再讲。</td><td>判断是否有实际需求、谁参与决策。</td></tr>
+              <tr><td>沟通中</td><td>选一个痛点，用真实演示回应；说明适用条件和待核实事项。</td><td>确认对方是否愿意看完整演示或试用。</td></tr>
+              <tr><td>离店后</td><td>记录客户同意的跟进方式与时间；按约定发送资料，不群发骚扰。</td><td>形成明确的下次联系时间或礼貌结束。</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="section" id="open">
+        <h2>03 · 开场、探需与转场</h2>
+        <h3>通用开场（30秒）</h3>
+        <div class="script">
+          <button class="copy" type="button" onclick="copyText(this)">复制</button>
+          <p>“老板您好，打扰一下。我是华安网的【姓名】，我们在岳阳做IT和门店数字化服务，也有一款叫智店云的智慧门店系统，主要涉及收银、会员、库存和经营数据。现在方便占用您半分钟吗？不方便的话我留个联系方式，下次按您方便的时间来。”</p>
+        </div>
+        <h3>四个探需问题（一次问一两个即可）</h3>
+        <ul>
+          <li>“您现在收银和每天对账主要怎么做？”</li>
+          <li>“库存平时怎么盘？哪些时候最容易出现账实不一致？”</li>
+          <li>“会员资料、积分或优惠活动现在怎么管理？”</li>
+          <li>“如果只能先改善一件事，您最希望省下哪一步的时间？”</li>
+        </ul>
+        <h3>听到痛点后的转场</h3>
+        <div class="script">
+          <button class="copy" type="button" onclick="copyText(this)">复制</button>
+          <p>“我听下来，您现在比较在意的是【复述对方原话】。我不先给您讲一堆模块，给您看一下智店云里和这件事相关的操作，您判断是否合适，可以吗？”</p>
+        </div>
+      </section>
+
+      <section class="section" id="audience">
+        <h2>04 · 按门店类型调整话术</h2>
+        <div class="grid">
+          <article class="card">
+            <span class="tag">便利店 / 小超市</span><h3>切入库存、收银、交接班</h3>
+            <p><strong>问：</strong>“店里商品大概多少种？进货、盘点、交班现在分别怎么记？”</p>
+            <p><strong>说：</strong>“如果您最头疼的是商品和库存，我可以先演示扫码收银和库存记录怎么衔接，再一起核对您常用设备是否适配。”</p>
+          </article>
+          <article class="card">
+            <span class="tag">餐饮 / 奶茶 / 小吃</span><h3>切入点单、收银、会员</h3>
+            <p><strong>问：</strong>“高峰期点单收银会不会排队？外带、堂食和会员活动分别怎么处理？”</p>
+            <p><strong>说：</strong>“我可以按您现在的点单流程演示相关功能。具体桌台、扫码点单或后厨流程支持到什么程度，我们对着实际版本逐项确认。”</p>
+          </article>
+          <article class="card">
+            <span class="tag">美容美发 / 服务门店</span><h3>切入会员和复购管理</h3>
+            <p><strong>问：</strong>“客户资料、消费记录和优惠活动目前放在哪里？员工交接时好不好查？”</p>
+            <p><strong>说：</strong>“智店云有会员管理相关能力，我可以先展示会员档案和消费记录。预约、疗程卡、技师排班等细节，先按您需要的流程确认当前版本。”</p>
+          </article>
+          <article class="card">
+            <span class="tag">服装 / 鞋帽 / 专卖店</span><h3>切入商品与库存</h3>
+            <p><strong>问：</strong>“商品是否有颜色、尺码等规格？调货、盘点和畅销款统计通常怎么做？”</p>
+            <p><strong>说：</strong>“我想先了解您商品规格和库存的管理方式，再演示现有版本能覆盖的部分；特殊的款色码规则我们先核实，不会先口头保证。”</p>
+          </article>
+          <article class="card">
+            <span class="tag">多门店 / 连锁</span><h3>切入总部视角和权限</h3>
+            <p><strong>问：</strong>“现在有几家门店？总部最希望统一看哪些数据？各店是否要分权限管理？”</p>
+            <p><strong>说：</strong>“我们可以按总部、门店和岗位梳理一遍，再确认当前版本的多店管理范围、数据权限和费用结构，给您一个清晰方案。”</p>
+          </article>
+          <article class="card">
+            <span class="tag">夫妻店 / 个体店</span><h3>切入简单与成本</h3>
+            <p><strong>问：</strong>“平时主要是您自己看店吗？现在记账、会员或库存，哪件事最想省心一点？”</p>
+            <p><strong>说：</strong>“不用一下子上很多功能。我们先看您最常用的一项操作是否简单，再把试用方式和费用讲清楚，您觉得值得再考虑。”</p>
+          </article>
+        </div>
+        <h3>遇到店员、前台或非决策人</h3>
+        <div class="script">
+          <button class="copy" type="button" onclick="copyText(this)">复制</button>
+          <p>“谢谢您。我不耽误您工作。请问老板或负责门店系统的同事通常什么时候方便？如果您愿意，我留一张资料，麻烦您在合适的时候转交；不方便也没关系。”</p>
+        </div>
+      </section>
+
+      <section class="section" id="demo">
+        <h2>05 · 现场演示：少讲功能，多演一遍流程</h2>
+        <p class="lead">演示前先征求同意。优先使用演示环境或虚构数据；未经对方明确同意，不查看、拍摄或录入真实顾客信息、订单和经营数据。</p>
+        <ol>
+          <li><strong>复述需求：</strong>“您刚说最想解决的是【问题】，我就演示这一个环节。”</li>
+          <li><strong>打开演示入口：</strong><a href="https://zdy.lihuaan.cn" target="_blank" rel="noopener noreferrer">zdy.lihuaan.cn</a>。如网络不稳定，改约线上演示，不要拿无法正常展示的页面硬讲。</li>
+          <li><strong>演示对应流程：</strong>围绕收银、会员、库存、经营数据或线上商城中与客户需求最相关的一项。</li>
+          <li><strong>邀请客户操作：</strong>“您愿意自己点一下试试吗？哪一步不顺手直接告诉我。”</li>
+          <li><strong>确认适配条件：</strong>记录现有设备、网络、门店数量、商品/会员数据，以及需要核实的功能。</li>
+        </ol>
+        <div class="script">
+          <button class="copy" type="button" onclick="copyText(this)">复制</button>
+          <p>“这是演示环境，里面的数据用于展示，不是您门店的真实经营数据。您如果决定进一步了解，我们可以再核对实际商品、设备和业务流程，确认怎么试用、是否需要迁移数据以及具体费用。”</p>
+        </div>
+        <div class="note"><strong>推荐的演示顺序：</strong>客户提出的问题 → 对应的一项操作 → 客户亲自试一下 → 讨论适配条件 → 约定下一步。不要把所有菜单从头讲到尾。</div>
+      </section>
+
+      <section class="section" id="objections">
+        <h2>06 · 常见异议与建议回答</h2>
+        <div class="qa"><p class="question">“我现在这套用得好好的。”</p><p class="answer">“那挺好，没必要为了换系统而换。您如果愿意，我可以只展示一下【客户刚提到的需求】怎么处理，您比较后再决定要不要继续了解。”</p></div>
+        <div class="qa"><p class="question">“我店小，用不上这么多功能。”</p><p class="answer">“理解，小店最重要的是简单、顺手。我们先按您每天真正会用的功能看一遍，再确认版本和费用；如果不划算，我会直接告诉您。”</p></div>
+        <div class="qa"><p class="question">“多少钱？现在就给个价。”</p><p class="answer">“价格要看门店数量、需要的功能和服务范围。我不想报一个之后不准确的数。您看我先记录需求，核实当前方案后，把费用、包含内容和可能的额外费用一起给您。”</p></div>
+        <div class="qa"><p class="question">“免费试用吗？”</p><p class="answer">“官网产品页有免费试用的产品标识，具体期限、开通条件和包含功能以当前试用规则为准。我可以帮您确认后再约时间，不会先替您承诺具体天数。”</p></div>
+        <div class="qa"><p class="question">“原来的商品、会员数据能导进去吗？”</p><p class="answer">“这要看原系统能导出的格式、数据完整度和当前迁移支持范围。您先不用把客户隐私资料发给我；我们可以先确认字段和迁移条件，再决定是否需要做样例测试。”</p></div>
+        <div class="qa"><p class="question">“能接我现有的收银机、打印机或扫码枪吗？”</p><p class="answer">“要看具体品牌、型号、连接方式和当前版本支持情况。您把型号拍给我或记下来，我核实兼容清单后再答复，不会凭经验保证都能接。”</p></div>
+        <div class="qa"><p class="question">“断网了还能不能用？数据安全吗？”</p><p class="answer">“这两项都值得先确认。我先记录您的网络环境和关注的数据范围，按当前版本的离线能力、备份与权限说明给您准确答复；在核实前不做绝对保证。”</p></div>
+        <div class="qa"><p class="question">“员工不会用，学起来麻烦。”</p><p class="answer">“这个顾虑很实际。我们可以请实际操作的员工一起看最常用的流程，让他亲自试一遍；培训安排和服务范围我也会在方案里写明。”</p></div>
+        <div class="qa"><p class="question">“我考虑考虑 / 现在没空。”</p><p class="answer">“当然，您先忙。我把简要资料留给您。若您方便，我【某天/某时】再联系一次；如果不需要继续跟进，您也可以直接告诉我。”</p></div>
+        <div class="qa"><p class="question">“你们和收银平台、财务软件能对接吗？”</p><p class="answer">“要看您用的平台、要同步的数据和接口条件。您告诉我软件名称和想打通的流程，我带回去核实；未确认前不承诺一定能对接。”</p></div>
+      </section>
+
+      <section class="section" id="close">
+        <h2>07 · 不强推的收尾与跟进</h2>
+        <h3>客户有兴趣：约一次有目标的演示</h3>
+        <div class="script">
+          <button class="copy" type="button" onclick="copyText(this)">复制</button>
+          <p>“今天先了解到您最关心【需求】。我建议约【时间】，用【时长】把【具体流程】演示一遍，同时核对【设备/数据/门店数】。您看【选项A】还是【选项B】方便？”</p>
+        </div>
+        <h3>客户愿意试用：先说清规则</h3>
+        <div class="script">
+          <button class="copy" type="button" onclick="copyText(this)">复制</button>
+          <p>“我可以帮您确认当前试用的期限、功能、是否需要绑定设备，以及到期后的费用和数据处理方式。您看清楚这些再决定开通，避免试用后产生误解。”</p>
+        </div>
+        <h3>客户暂不考虑：礼貌离开</h3>
+        <div class="script">
+          <button class="copy" type="button" onclick="copyText(this)">复制</button>
+          <p>“好的，感谢您听我介绍，我不打扰您做生意了。资料您留着，有需要时联系我就行。祝您生意顺利。”</p>
+        </div>
+        <h3>跟进消息（仅在对方同意后发送）</h3>
+        <div class="script">
+          <button class="copy" type="button" onclick="copyText(this)">复制</button>
+          <p>“老板您好，我是今天到店沟通智店云的【姓名】。您提到比较关心【需求】，我把相关演示/资料发给您参考。关于【待核实事项】，我会确认后再回复。您方便时看即可；如果暂时不需要跟进，告诉我一声就好。”</p>
+        </div>
+      </section>
+
+      <section class="section" id="checklist">
+        <h2>08 · 出发前与拜访后检查清单</h2>
+        <h3>出发前</h3>
+        <ul class="checklist">
+          <li>手机电量、网络和智店云演示入口可用</li>
+          <li>准备简洁介绍、名片/二维码与记录方式</li>
+          <li>熟悉当前试用政策、报价流程和可确认的功能</li>
+          <li>规划拜访路线，避开门店繁忙高峰</li>
+          <li>演示环境使用示例数据，不带入其他客户资料</li>
+          <li>衣着整洁，主动征求沟通时间</li>
+        </ul>
+        <h3>每次拜访后记录</h3>
+        <div class="table-wrap">
+          <table>
+            <tbody>
+              <tr><th>门店 / 行业</th><td>____________________________________________</td></tr>
+              <tr><th>联系人 / 决策角色</th><td>____________________________________________</td></tr>
+              <tr><th>目前怎么做</th><td>____________________________________________</td></tr>
+              <tr><th>对方最关心的问题</th><td>____________________________________________</td></tr>
+              <tr><th>待核实事项</th><td>设备 / 价格 / 迁移 / 网络 / 功能 / 其他：____________</td></tr>
+              <tr><th>下一步与约定时间</th><td>____________________________________________</td></tr>
+              <tr><th>联系许可</th><td>□ 同意按约定方式跟进　□ 暂不跟进</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="note warning"><strong>拜访底线：</strong>不妨碍经营、不冒充平台或政府人员、不夸大案例和收益、不擅自拍摄店内或顾客信息、不未经许可添加私人联系方式、不在对方明确拒绝后继续纠缠。</div>
+        <p><strong>官网：</strong><a href="https://lihuaan.cn" target="_blank" rel="noopener noreferrer">lihuaan.cn</a>　<strong>智店云演示入口：</strong><a href="https://zdy.lihuaan.cn" target="_blank" rel="noopener noreferrer">zdy.lihuaan.cn</a></p>
+      </section>
+      <footer class="footer">华安网 · 智店云上门营销方案与话术本<br>建议根据当前产品版本、正式报价和实际服务政策定期校准本手册。</footer>
+    </main>
+  </div>
+  <script>
+    function copyText(button) {
+      var text = button.parentElement.querySelector("p").innerText;
+      if (!navigator.clipboard) {
+        var field = document.createElement("textarea");
+        field.value = text;
+        field.style.position = "fixed";
+        field.style.opacity = "0";
+        document.body.appendChild(field);
+        field.select();
+        document.execCommand("copy");
+        field.remove();
+      } else {
+        navigator.clipboard.writeText(text).catch(function () {
+          window.prompt("复制以下话术：", text);
+        });
+      }
+      var original = button.innerText;
+      button.innerText = "已复制";
+      window.setTimeout(function () { button.innerText = original; }, 1400);
+    }
+  </script>
+</body>
+</html>
