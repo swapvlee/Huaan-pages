@@ -1,0 +1,1 @@
+import{n as e,t}from"./useAuth-ekQUrB_T.js";function n(){let{profile:n,loading:r}=t();return r||!n?!1:e(n.user_type)}export{n as t};
