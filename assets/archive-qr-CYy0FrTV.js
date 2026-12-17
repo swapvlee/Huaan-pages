@@ -1,0 +1,1 @@
+function e(e){return`/admin/projects/archive/files/detail?id=${e}`}function t(){let e=`/`.replace(/\/+$/,``);return e===``?``:e}function n(n){return`${typeof window>`u`?``:window.location.origin}${t()}${e(n.id)}`}function r(e){return e.archive_no||e.code}export{r as n,n as r,e as t};

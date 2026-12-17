@@ -1,0 +1,1 @@
+function e(e,t=Date.now()){if(!e||!Number.isFinite(e))return``;let n=t-e;if(n<=0)return`刚刚`;let r=Math.floor(n/6e4);if(r<1)return`刚刚`;if(r<60)return`${r} 分钟前`;let i=Math.floor(r/60);return i<24?`${i} 小时前`:`${Math.floor(i/24)} 天前`}export{e as t};
