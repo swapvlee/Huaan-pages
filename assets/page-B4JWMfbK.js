@@ -1,1 +1,0 @@
-import{t as e}from"./vendor-react-xSxboM_v.js";import{V as t}from"./vendor-Dkx4dHfG.js";var n=e();function r(){return(0,n.jsx)(t,{to:`/admin/office/finance/payments`,replace:!0})}export{r as default};
